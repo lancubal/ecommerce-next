@@ -2,7 +2,7 @@
 
 A high-performance, modern e-commerce application built with **Next.js 14+ (App Router)**, **React Server Components**, and **Tailwind CSS**. This project demonstrates a "Headless" architecture focused on speed, SEO, and developer experience.
 
-![Project Preview](https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=1000&auto=format&fit=crop)
+![Project Preview](./public/screenshots/dashboard.png)
 
 ## ✨ Key Features
 
